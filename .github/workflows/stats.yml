@@ -18,13 +18,14 @@ jobs:
     timeout-minutes: 5
 
     steps:
-      - name: generate stats.svg
-        uses: readme-tools/github-readme-stats-action@v1
-        with:
-          card: stats
-          options: username=${{ github.repository_owner }}&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&locale=pt-br&hide_border=false
-          path: dist/stats.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
+      - name: fetch and validate stats.svg
+        run: |
+          mkdir -p dist
+          curl -fsSL "https://github-readme-stats.profile-readme-generator.com/api?username=${{ github.repository_owner }}&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&locale=pt-br&hide_border=false" -o dist/stats.svg
+          if grep -qi "Something went wrong" dist/stats.svg; then
+            echo "Stats API returned an error card; aborting overwrite."
+            exit 1
+          fi
 
       - name: push stats.svg to stats-output branch
         uses: crazy-max/ghaction-github-pages@v3.1.0

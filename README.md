@@ -85,7 +85,7 @@
 ###
 
 <div data-importer="stats" align="center">
-  <img src="https://raw.githubusercontent.com/viictorpaes/viictorpaes/stats-output/stats.svg" height="165" alt="stats graph" />
+  <img src="https://github-readme-stats.profile-readme-generator.com/api?username=viictorpaes&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&locale=pt-br&hide_border=false" height="165" alt="stats graph" />
   <img src="https://raw.githubusercontent.com/viictorpaes/viictorpaes/languages-output/languages.svg" height="165" alt="languages graph" />
 </div>
 
