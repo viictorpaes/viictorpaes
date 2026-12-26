@@ -1,5 +1,5 @@
 <div data-importer="border">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Victor%20Paes&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=Full%20Stack%20Developer%20%7C%20JS%20%26%20TS%20Enthusiast%20%7C%20Java%20%26%20Spring%20Boot&descAlignY=55&descSize=16" alt="Header Victor Paes" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Victor%20Paes&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=Full%20Stack%20Developer%20%7C%20TypeScript%20%E2%80%A2%20React%20%E2%80%A2%20NestJS%20%E2%80%A2%20Java%20%26amp%3B%20Spring%20Boot&descAlignY=55&descSize=16" alt="Header Victor Paes" />
 </div>
 
 ###
