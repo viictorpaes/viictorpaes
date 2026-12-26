@@ -124,6 +124,12 @@
 
 ###
 
+<div align="center">
+  <img data-importer="snake" src="https://raw.githubusercontent.com/viictorpaes/viictorpaes/snake-output/snake.svg" alt="Snake animation" />
+</div>
+
+###
+
 <div data-importer="border">
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=110&section=footer" alt="Footer" />
 </div>
